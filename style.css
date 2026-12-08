@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #eff3f8; color: #172a43; font: 1rem/1.5 system-ui, sans-serif; }
+main { width: min(94%, 790px); margin: clamp(1rem, 5vw, 3rem) auto; }
+header { padding: clamp(1.25rem, 5vw, 2.5rem); background: #193653; color: white; border-radius: 1rem; }
+header p { color: #d5e9ff; margin: .4rem 0 0; }
+h1, h2, h3 { margin: 0; }
+.panel { margin-top: 1rem; padding: clamp(1rem, 4vw, 1.6rem); border: 1px solid #d3deec; border-radius: 1rem; background: white; }
+.lookup, .heading, #samples { display: flex; flex-wrap: wrap; gap: .55rem; align-items: center; }
+label { display: block; font-weight: 650; margin-bottom: .35rem; }
+input, button { font: inherit; padding: .55rem .75rem; border: 1px solid #768ba5; border-radius: .5rem; }
+input { flex: 1 1 12rem; min-width: 0; }
+button { color: white; background: #205495; cursor: pointer; }
+#samples { margin-top: .85rem; }
+#samples button { background: #eef4fc; color: #173e70; }
+#notice:empty { display: none; }
+#badge { border-radius: .35rem; background: #e4efff; color: #123e7c; padding: .15rem .55rem; font-weight: 650; }
+#badge[data-state="Delayed"] { background: #ffedc5; color: #684500; }
+#badge[data-state="Delivered"] { background: #d7f4e6; color: #145840; }
+#update { padding: .7rem; background: #fff6e1; border-radius: .5rem; }
+ol { margin: .8rem 0 0; padding-left: 1.5rem; }
+li { padding: .55rem .35rem; border-bottom: 1px solid #dce5ef; }
+li span { display: block; color: #415875; }
+:focus-visible { outline: 3px solid #1368cb; outline-offset: 2px; }

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Courier Tracker</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<main>
+<header><h1>Courier Tracker</h1><p>Follow a demo parcel from booking to delivery.</p></header>
+<section class="panel" aria-label="Tracking lookup">
+<form id="lookup">
+<label for="tracking">Tracking number</label>
+<div class="lookup"><input id="tracking" required maxlength="24" placeholder="CT-1042" spellcheck="false"><button>Track parcel</button></div>
+</form>
+<div id="samples" aria-label="Example tracking numbers"></div>
+<p id="notice" role="status"></p>
+</section>
+<section class="panel" id="result" hidden aria-labelledby="parcel">
+<div class="heading"><h2 id="parcel"></h2><span id="badge"></span></div>
+<p id="route"></p>
+<p id="update" hidden></p>
+<h3>Shipment timeline</h3>
+<ol id="timeline"></ol>
+</section>
+</main>
+</body>
+</html>
